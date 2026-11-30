@@ -1,5 +1,5 @@
 ---
-title: Refactoring Week 13
+title: Refactoring Week 14
 description: Refactoring
 author: Cheongu Kim
 date: 2026-11-30 22:00:00 +0900
